@@ -1,0 +1,15 @@
+{
+  "user_bot_token": "BOT_TOKEN",
+  "admin_bot_token": "ADMIN_BOT_TOKEN",
+  "payment_provider_token": "",
+  "superadmin_id": 0,
+  "database_url": "sqlite+aiosqlite:///data/bot_database.db",
+  "defaults": {
+    "training_text": "Стандартный текст, обновите через административного бота",
+    "contact_text": "Стандартный текст, обновите через административного бота",
+    "guide_name": "Гайд",
+    "guide_description": "Вы можете купить гайд",
+    "guide_price": 100,
+    "guide_file_path": "data/guide.pdf"
+  }
+}

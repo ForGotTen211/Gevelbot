@@ -1,0 +1,16 @@
+services:
+  bot:
+    build: .
+    container_name: gevelbot
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      # Example of overriding from compose directly if needed:
+      # - USER_BOT_TOKEN=${USER_BOT_TOKEN}
+      # - ADMIN_BOT_TOKEN=${ADMIN_BOT_TOKEN}
+      # - SUPERADMIN_ID=${SUPERADMIN_ID}
